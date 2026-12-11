@@ -24,6 +24,7 @@ export type Database = {
           previous_values: Json | null
           updated_by: string
         }
+        ComputedFields: never
         Insert: {
           config_version: number
           created_at?: string
@@ -67,6 +68,7 @@ export type Database = {
           updated_by: string
           version: number
         }
+        ComputedFields: never
         Insert: {
           active_agent_profile?: string
           budget_policy?: string
@@ -84,7 +86,7 @@ export type Database = {
           routing_mode?: string
           secondary_model?: string
           secondary_provider?: string
-          secondary_weight?: number | null
+          secondary_weight?: never
           updated_at?: string
           updated_by?: string
           version?: number
@@ -106,7 +108,7 @@ export type Database = {
           routing_mode?: string
           secondary_model?: string
           secondary_provider?: string
-          secondary_weight?: number | null
+          secondary_weight?: never
           updated_at?: string
           updated_by?: string
           version?: number
@@ -133,6 +135,7 @@ export type Database = {
           status: string
           ttft_ms: number | null
         }
+        ComputedFields: never
         Insert: {
           agent_profile: string
           cached_tokens?: number
@@ -179,19 +182,20 @@ export type Database = {
           created_at: string
           email: string | null
           id: string
-          messages: Json
+          messages: NonNullable<Json>
           name: string | null
           phone: string | null
           session_id: string
           updated_at: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
           email?: string | null
           id?: string
-          messages?: Json
+          messages?: NonNullable<Json>
           name?: string | null
           phone?: string | null
           session_id: string
@@ -203,7 +207,7 @@ export type Database = {
           created_at?: string
           email?: string | null
           id?: string
-          messages?: Json
+          messages?: NonNullable<Json>
           name?: string | null
           phone?: string | null
           session_id?: string
@@ -225,6 +229,7 @@ export type Database = {
           user_agent: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           company: string
           concern?: string | null
